@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/RIVM-bioinformatics/juno-variant-typing/compare/v0.7.0...v0.7.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* update juno lib in yaml and pin numpy ([99d2d8c](https://github.com/RIVM-bioinformatics/juno-variant-typing/commit/99d2d8c92878bde2e9d86c7c3163d26c35625e6d))
+
 ## [0.7.0](https://github.com/RIVM-bioinformatics/juno-variant-typing/compare/v0.6.0...v0.7.0) (2025-12-17)
 
 
